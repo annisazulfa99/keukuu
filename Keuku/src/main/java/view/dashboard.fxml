@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="500.0" prefWidth="700.0" style="-fx-background-color: #c7ddb5;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.DashboardController">
+   <children>
+      <Label fx:id="welcomeLabel" layoutX="50.0" layoutY="30.0" text="Selamat Datang!" textFill="#4b6043">
+         <font>
+            <Font name="Rockwell Extra Bold" size="30.0" />
+         </font>
+      </Label>
+      
+      <AnchorPane layoutX="50.0" layoutY="100.0" prefHeight="150.0" prefWidth="200.0" style="-fx-background-color: white; -fx-background-radius: 15; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10, 0, 0, 5);">
+         <children>
+            <Label layoutX="50.0" layoutY="20.0" text="Pemasukan" textFill="#4b6043">
+               <font>
+                  <Font name="Yu Gothic UI Semibold" size="18.0" />
+               </font>
+            </Label>
+            <Label fx:id="totalIncomeLabel" layoutX="30.0" layoutY="80.0" text="Rp 0" textFill="#2e7d32">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      
+      <AnchorPane layoutX="270.0" layoutY="100.0" prefHeight="150.0" prefWidth="200.0" style="-fx-background-color: white; -fx-background-radius: 15; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10, 0, 0, 5);">
+         <children>
+            <Label layoutX="45.0" layoutY="20.0" text="Pengeluaran" textFill="#4b6043">
+               <font>
+                  <Font name="Yu Gothic UI Semibold" size="18.0" />
+               </font>
+            </Label>
+            <Label fx:id="totalExpenseLabel" layoutX="30.0" layoutY="80.0" text="Rp 0" textFill="#c62828">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      
+      <AnchorPane layoutX="490.0" layoutY="100.0" prefHeight="150.0" prefWidth="200.0" style="-fx-background-color: white; -fx-background-radius: 15; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10, 0, 0, 5);">
+         <children>
+            <Label layoutX="70.0" layoutY="20.0" text="Saldo" textFill="#4b6043">
+               <font>
+                  <Font name="Yu Gothic UI Semibold" size="18.0" />
+               </font>
+            </Label>
+            <Label fx:id="balanceLabel" layoutX="30.0" layoutY="80.0" text="Rp 0" textFill="#1565c0">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      
+      <Button fx:id="btnTransaction" layoutX="50.0" layoutY="300.0" mnemonicParsing="false" onAction="#goToTransaction" prefHeight="50.0" prefWidth="200.0" style="-fx-background-color: #4b6043; -fx-text-fill: white; -fx-cursor: hand; -fx-background-radius: 10;" text="Tambah Transaksi">
+         <font>
+            <Font name="System Bold" size="16.0" />
+         </font>
+      </Button>
+      
+      <Button fx:id="btnHistory" layoutX="270.0" layoutY="300.0" mnemonicParsing="false" onAction="#goToHistory" prefHeight="50.0" prefWidth="200.0" style="-fx-background-color: #4b6043; -fx-text-fill: white; -fx-cursor: hand; -fx-background-radius: 10;" text="Lihat History">
+         <font>
+            <Font name="System Bold" size="16.0" />
+         </font>
+      </Button>
+      
+      <Button fx:id="btnProfile" layoutX="490.0" layoutY="300.0" mnemonicParsing="false" onAction="#goToProfile" prefHeight="50.0" prefWidth="200.0" style="-fx-background-color: #4b6043; -fx-text-fill: white; -fx-cursor: hand; -fx-background-radius: 10;" text="Profile">
+         <font>
+            <Font name="System Bold" size="16.0" />
+         </font>
+      </Button>
+      
+      <Button fx:id="btnLogout" layoutX="280.0" layoutY="400.0" mnemonicParsing="false" onAction="#logout" prefHeight="40.0" prefWidth="140.0" style="-fx-background-color: #d32f2f; -fx-text-fill: white; -fx-cursor: hand; -fx-background-radius: 10;" text="Logout">
+         <font>
+            <Font name="System Bold" size="16.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

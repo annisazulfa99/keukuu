@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="500.0" prefWidth="600.0" style="-fx-background-color: #c7ddb5;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.TransactionController">
+   <children>
+      <Label layoutX="150.0" layoutY="30.0" text="Tambah Transaksi" textFill="#4b6043">
+         <font>
+            <Font name="Rockwell Extra Bold" size="40.0" />
+         </font>
+      </Label>
+      
+      <Label layoutX="100.0" layoutY="120.0" text="TIPE" textFill="#4b6043">
+         <font>
+            <Font name="Yu Gothic UI Semibold" size="16.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="typeCombo" layoutX="280.0" layoutY="118.0" prefHeight="30.0" prefWidth="220.0" style="-fx-border-color: #4b6043; -fx-border-width: 2; -fx-border-radius: 5; -fx-background-radius: 5;" />
+      
+      <Label layoutX="100.0" layoutY="170.0" text="JUMLAH" textFill="#4b6043">
+         <font>
+            <Font name="Yu Gothic UI Semibold" size="16.0" />
+         </font>
+      </Label>
+      <TextField fx:id="amountField" layoutX="280.0" layoutY="168.0" prefHeight="30.0" prefWidth="220.0" promptText="Masukkan jumlah" style="-fx-border-color: #4b6043; -fx-border-width: 2; -fx-border-radius: 5; -fx-background-radius: 5;" />
+      
+      <Label layoutX="100.0" layoutY="220.0" text="KATEGORI" textFill="#4b6043">
+         <font>
+            <Font name="Yu Gothic UI Semibold" size="16.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="categoryCombo" layoutX="280.0" layoutY="218.0" prefHeight="30.0" prefWidth="220.0" style="-fx-border-color: #4b6043; -fx-border-width: 2; -fx-border-radius: 5; -fx-background-radius: 5;" />
+      
+      <Label layoutX="100.0" layoutY="270.0" text="DESKRIPSI" textFill="#4b6043">
+         <font>
+            <Font name="Yu Gothic UI Semibold" size="16.0" />
+         </font>
+      </Label>
+      <TextArea fx:id="descriptionArea" layoutX="280.0" layoutY="268.0" prefHeight="80.0" prefWidth="220.0" promptText="Masukkan deskripsi (opsional)" style="-fx-border-color: #4b6043; -fx-border-width: 2; -fx-border-radius: 5; -fx-background-radius: 5;" wrapText="true" />
+      
+      <Button fx:id="btnSave" layoutX="220.0" layoutY="390.0" mnemonicParsing="false" onAction="#saveTransaction" prefHeight="40.0" prefWidth="100.0" style="-fx-background-color: #4b6043; -fx-text-fill: white; -fx-cursor: hand; -fx-background-radius: 10;" text="Simpan">
+         <font>
+            <Font name="System Bold" size="16.0" />
+         </font>
+      </Button>
+      
+      <Button fx:id="btnCancel" layoutX="340.0" layoutY="390.0" mnemonicParsing="false" onAction="#goToDashboard" prefHeight="40.0" prefWidth="100.0" style="-fx-background-color: #d32f2f; -fx-text-fill: white; -fx-cursor: hand; -fx-background-radius: 10;" text="Batal">
+         <font>
+            <Font name="System Bold" size="16.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
